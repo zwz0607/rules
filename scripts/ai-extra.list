@@ -12,6 +12,10 @@ DOMAIN-SUFFIX,modelcontextprotocol.io
 DOMAIN-SUFFIX,modelcontextprotocol.net
 DOMAIN-SUFFIX,modelcontextprotocol.org
 
+# Meta Muse (added 2026-12-10; muse.ai for auth/API, metaaivm.com for the encrypted chat WebSocket).
+DOMAIN-SUFFIX,muse.ai
+DOMAIN-SUFFIX,metaaivm.com
+
 # Chinese AI services (added 2026-11-27; not covered by Sukka or funnysurge).
 # Narrow hosts/suffixes only. Never add aliyun.com, baidu.com, tencent.com (too broad).
 DOMAIN-SUFFIX,deepseek.com
