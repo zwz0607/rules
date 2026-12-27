@@ -19,14 +19,14 @@ jobs:
           set -euo pipefail
           for app in Surge Loon Shadowrocket; do
             for svc in Telegram Whatsapp Instagram TikTok YouTube Netflix; do
-              curl -fsSL "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/$app/$svc/$svc.list" -o "rule/$app/$svc/$svc.list"
+              curl -fsSL --retry 5 --retry-delay 5 --retry-all-errors "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/$app/$svc/$svc.list" -o "rule/$app/$svc/$svc.list"
             done
           done
 
       - name: Sync AI list from Sukka + curated extras
         run: |
           set -euo pipefail
-          curl -fsSL "https://ruleset.skk.moe/List/non_ip/ai.conf" -o /tmp/ai.conf
+          curl -fsSL --retry 5 --retry-delay 5 --retry-all-errors "https://ruleset.skk.moe/List/non_ip/ai.conf" -o /tmp/ai.conf
           grep -v '^#' /tmp/ai.conf | grep -v '^$' > /tmp/ai-rules.txt
           build_ai() {
             local app="$1"
@@ -61,7 +61,7 @@ jobs:
       - name: Sync Bybit list from v2fly + curated extras
         run: |
           set -euo pipefail
-          curl -fsSL "https://raw.githubusercontent.com/v2fly/domain-list-community/master/data/bybit" -o /tmp/bybit.txt
+          curl -fsSL --retry 5 --retry-delay 5 --retry-all-errors "https://raw.githubusercontent.com/v2fly/domain-list-community/master/data/bybit" -o /tmp/bybit.txt
           grep -E '^(full|domain):' /tmp/bybit.txt | sed -E 's/^(full|domain):/DOMAIN,/' | sort > /tmp/bybit-domains.txt
           grep -v -E '^(full|domain):' /tmp/bybit.txt | grep -v '^$' | grep -v '^#' | sed 's/^/DOMAIN-SUFFIX,/' | sort > /tmp/bybit-suffixes.txt
           build_bybit() {
