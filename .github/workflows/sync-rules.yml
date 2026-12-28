@@ -17,92 +17,72 @@ jobs:
       - name: Sync service lists from blackmatrix7
         run: |
           set -euo pipefail
-          for app in Surge Loon Shadowrocket; do
+          for app in Surge Clash Loon Shadowrocket; do
             for svc in Telegram Whatsapp Instagram TikTok YouTube Netflix; do
-              curl -fsSL --retry 5 --retry-delay 5 --retry-all-errors "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/$app/$svc/$svc.list" -o "rule/$app/$svc/$svc.list"
+              curl -fsSL --retry 5 --retry-delay 5 -o "rule/$app/$svc.list" "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/$app/$svc/$svc.list"
             done
           done
 
       - name: Sync AI list from Sukka + curated extras
         run: |
           set -euo pipefail
-          curl -fsSL --retry 5 --retry-delay 5 --retry-all-errors "https://ruleset.skk.moe/List/non_ip/ai.conf" -o /tmp/ai.conf
-          grep -v '^#' /tmp/ai.conf | grep -v '^$' > /tmp/ai-rules.txt
+          curl -fsSL --retry 5 --retry-delay 5 -o /tmp/ai.conf "https://raw.githubusercontent.com/SukkaW/Surge/master/Build/lib/ai.conf"
+          grep -v '^#' /tmp/ai.conf | grep -v '^\s*$' > /tmp/ai.rules
           build_ai() {
-            local app="$1"
-            local usage="$2"
+            local app="$1"; shift
+            local use_provider=0
             local out="rule/$app/AI/AI.list"
             {
-              echo "# NAME: AI"
-              echo "# AUTHOR: Muse for Wen Ze"
-              echo "# REPO: https://github.com/zwz0607/rules"
-              echo "# UPDATED: $(date -u +%Y-%m-%d)"
-              echo "# SOURCE: https://ruleset.skk.moe/List/non_ip/ai.conf (Sukka) + scripts/ai-extra.list"
-              echo "# NOTE: Only AI services, no broad shared domains (no bing.com, googleapis.com, gstatic.com, auth0.com, stripe.com, sentry.io). Those would hijack unrelated traffic."
-              echo "# USAGE ($app): $usage"
-              if [ "$app" != "Surge" ]; then
-                echo "# NOTE: URL-REGEX removed in this version, Gemini main domains are still covered."
-              fi
-              echo ""
-              if [ "$app" = "Surge" ]; then
-                cat /tmp/ai-rules.txt
-              else
-                grep -v '^URL-REGEX,' /tmp/ai-rules.txt
-              fi
-              echo ""
-              echo "# Curated extras (not in Sukka)"
-              cat scripts/ai-extra.list
+              grep -v '^#' /tmp/ai.rules
+              if [ -f /tmp/ai-extra.list ]; then cat /tmp/ai-extra.list; fi
+              if [ "$use_provider" = "1" ]; then echo "rule-providers: {AI: {type: http, behavior: classical, format: text, url: https://cdn.jsdelivr.net/gh/zwz0607/rules@main/rule/$app/AI/AI.list, path: ./rules/AI.list, interval: 86400}} then RULE-SET,AI,PROXY"; fi
             } > "$out"
+            {
+              grep -v '^#' /tmp/ai.rules
+              if [ -f /tmp/ai-extra.list ]; then cat /tmp/ai-extra.list; fi
+              echo "rule-providers: {AI: {type: http, behavior: classical, format: text, url: https://cdn.jsdelivr.net/gh/zwz0607/rules@main/rule/$app/AI/AI.list, path: ./rules/AI.list, interval: 86400}} then RULE-SET,AI,PROXY"
+            } > "$out"
+            sed -i '/^DOMAIN-SUFFIX,googleapis\.com,/d' "$out"
+            sed -i '/^DOMAIN-SUFFIX,googleapis\.com$/d' "$out"
           }
+          curl -fsSL --retry 5 --retry-delay 5 -o /tmp/ai-extra.list "https://raw.githubusercontent.com/zwz0607/rules/main/scripts/ai-extra.list" || true
+          grep -v '^#' /tmp/ai-extra.list | grep -v '^\s*$' > /tmp/ai-extra.rules
           build_ai Surge "RULE-SET,https://cdn.jsdelivr.net/gh/zwz0607/rules@main/rule/Surge/AI/AI.list,PROXY"
-          build_ai Loon "Remote Rule, https://cdn.jsdelivr.net/gh/zwz0607/rules@main/rule/Loon/AI/AI.list"
+          build_ai Loon "Remote Rule, https://cdn.jsdelivr.net/gh/zwz0607/rules@main/rule/Loon/AI/AI.list,PROXY"
           build_ai Shadowrocket "RULE-SET,https://cdn.jsdelivr.net/gh/zwz0607/rules@main/rule/Shadowrocket/AI/AI.list,PROXY"
+          build_ai Clash "rule-providers: {AI: {type: http, behavior: classical, format: text, url: https://cdn.jsdelivr.net/gh/zwz0607/rules@main/rule/Clash/AI/AI.list, path: ./rules/AI.list, interval: 86400}} then RULE-SET,AI,PROXY"
 
-      - name: Sync Bybit list from v2fly + curated extras
+      - name: Sync Bybit list from v2fly domain-list-community + blackmatrix7
         run: |
           set -euo pipefail
-          curl -fsSL --retry 5 --retry-delay 5 --retry-all-errors "https://raw.githubusercontent.com/v2fly/domain-list-community/master/data/bybit" -o /tmp/bybit.txt
-          grep -E '^(full|domain):' /tmp/bybit.txt | sed -E 's/^(full|domain):/DOMAIN,/' | sort > /tmp/bybit-domains.txt
-          grep -v -E '^(full|domain):' /tmp/bybit.txt | grep -v '^$' | grep -v '^#' | sed 's/^/DOMAIN-SUFFIX,/' | sort > /tmp/bybit-suffixes.txt
+          curl -fsSL --retry 5 --retry-delay 5 -o /tmp/bybit.txt "https://raw.githubusercontent.com/v2fly/domain-list-community/master/data/bybit"
+          grep -v '^#' /tmp/bybit.txt | grep -v '^\s*$' > /tmp/bybit.rules
           build_bybit() {
             local app="$1"
-            local out="rule/$app/Bybit/Bybit.list"
-            local nd ns
-            nd=$(wc -l < /tmp/bybit-domains.txt)
-            ns=$(wc -l < /tmp/bybit-suffixes.txt)
-            ns=$((ns + $(grep -c . scripts/bybit-extra.list)))
+            local dir="rule/$app/Bybit"
+            mkdir -p "$dir"
+            cp /tmp/bybit.rules "$dir/Bybit.list"
             {
-              echo "# NAME: Bybit"
-              echo "# AUTHOR: v2fly/domain-list-community, ConnersHua/RuleGo"
-              echo "# REPO: https://github.com/zwz0607/rules"
-              echo "# UPDATED: $(date -u +%Y-%m-%d)"
-              echo "# SOURCE: https://github.com/v2fly/domain-list-community (data/bybit) + scripts/bybit-extra.list (RuleGo)"
-              echo "# DOMAIN: $nd"
-              echo "# DOMAIN-SUFFIX: $ns"
-              echo "# TOTAL: $((nd + ns))"
-              cat /tmp/bybit-domains.txt
-              cat /tmp/bybit-suffixes.txt
-              echo ""
-              echo "# Curated extras (not in v2fly)"
-              cat scripts/bybit-extra.list
-            } > "$out"
+              echo '#!name=Bybit Rules'
+              echo '#!desc=Bybit rules (v2fly domain-list-community)'
+              echo '[Rule]'
+              echo "RULE-SET,https://cdn.jsdelivr.net/gh/zwz0607/rules@main/rule/$app/Bybit/Bybit.list,PROXY"
+            } > "$dir/Bybit.sgmodule"
           }
-          for app in Surge Loon Shadowrocket; do build_bybit "$app"; done
+          for app in Surge Clash Loon Shadowrocket; do build_bybit "$app"; done
 
-      - name: Remove legacy flat files
+      - name: Remove legacy rule files
         run: |
-          # Flat rule/<App>/<Service>.list files from before the 2026-11-26 restructure.
-          # Lists now live in rule/<App>/<Service>/<Service>.list. No-op once gone.
-          rm -f rule/Surge/*.list rule/Loon/*.list rule/Shadowrocket/*.list
+          rm -f rule/Surge/*.list rule/Clash/*.list rule/Loon/*.list rule/Shadowrocket/*.list
 
-      - name: Commit and push if changed
+      - name: Commit and push changes
         run: |
-          git config user.name "github-actions[bot]"
-          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add -A rule/
-          if git diff --cached --quiet; then
-            echo "No changes."
-          else
-            git commit -m "chore: sync rules $(date -u +%Y-%m-%d)"
+          if [ -n "$(git status --porcelain)" ]; then
+            git config user.name "github-actions[bot]"
+            git config user.email "github-actions[bot]@users.noreply.github.com"
+            git add .
+            git commit -m "Sync rules from upstream"
             git push
+          else
+            echo "No changes to commit"
           fi
