@@ -85,3 +85,57 @@ Raw: [https://raw.githubusercontent.com/zwz0607/rules/main/rule/Shadowrocket/Git
 CDN（推荐）: [https://cdn.jsdelivr.net/gh/zwz0607/rules@main/rule/Shadowrocket/Spotify/Spotify.list](https://cdn.jsdelivr.net/gh/zwz0607/rules@main/rule/Shadowrocket/Spotify/Spotify.list)
 
 Raw: [https://raw.githubusercontent.com/zwz0607/rules/main/rule/Shadowrocket/Spotify/Spotify.list](https://raw.githubusercontent.com/zwz0607/rules/main/rule/Shadowrocket/Spotify/Spotify.list)
+
+#### Disney
+
+CDN（推荐）: [https://cdn.jsdelivr.net/gh/zwz0607/rules@main/rule/Shadowrocket/Disney/Disney.list](https://cdn.jsdelivr.net/gh/zwz0607/rules@main/rule/Shadowrocket/Disney/Disney.list)
+
+Raw: [https://raw.githubusercontent.com/zwz0607/rules/main/rule/Shadowrocket/Disney/Disney.list](https://raw.githubusercontent.com/zwz0607/rules/main/rule/Shadowrocket/Disney/Disney.list)
+
+#### HBO
+
+CDN（推荐）: [https://cdn.jsdelivr.net/gh/zwz0607/rules@main/rule/Shadowrocket/HBO/HBO.list](https://cdn.jsdelivr.net/gh/zwz0607/rules@main/rule/Shadowrocket/HBO/HBO.list)
+
+Raw: [https://raw.githubusercontent.com/zwz0607/rules/main/rule/Shadowrocket/HBO/HBO.list](https://raw.githubusercontent.com/zwz0607/rules/main/rule/Shadowrocket/HBO/HBO.list)
+
+#### PrimeVideo
+
+CDN（推荐）: [https://cdn.jsdelivr.net/gh/zwz0607/rules@main/rule/Shadowrocket/PrimeVideo/PrimeVideo.list](https://cdn.jsdelivr.net/gh/zwz0607/rules@main/rule/Shadowrocket/PrimeVideo/PrimeVideo.list)
+
+Raw: [https://raw.githubusercontent.com/zwz0607/rules/main/rule/Shadowrocket/PrimeVideo/PrimeVideo.list](https://raw.githubusercontent.com/zwz0607/rules/main/rule/Shadowrocket/PrimeVideo/PrimeVideo.list)
+
+#### Hulu
+
+CDN（推荐）: [https://cdn.jsdelivr.net/gh/zwz0607/rules@main/rule/Shadowrocket/Hulu/Hulu.list](https://cdn.jsdelivr.net/gh/zwz0607/rules@main/rule/Shadowrocket/Hulu/Hulu.list)
+
+Raw: [https://raw.githubusercontent.com/zwz0607/rules/main/rule/Shadowrocket/Hulu/Hulu.list](https://raw.githubusercontent.com/zwz0607/rules/main/rule/Shadowrocket/Hulu/Hulu.list)
+
+#### AppleTV
+
+CDN（推荐）: [https://cdn.jsdelivr.net/gh/zwz0607/rules@main/rule/Shadowrocket/AppleTV/AppleTV.list](https://cdn.jsdelivr.net/gh/zwz0607/rules@main/rule/Shadowrocket/AppleTV/AppleTV.list)
+
+Raw: [https://raw.githubusercontent.com/zwz0607/rules/main/rule/Shadowrocket/AppleTV/AppleTV.list](https://raw.githubusercontent.com/zwz0607/rules/main/rule/Shadowrocket/AppleTV/AppleTV.list)
+
+#### ParamountPlus
+
+CDN（推荐）: [https://cdn.jsdelivr.net/gh/zwz0607/rules@main/rule/Shadowrocket/ParamountPlus/ParamountPlus.list](https://cdn.jsdelivr.net/gh/zwz0607/rules@main/rule/Shadowrocket/ParamountPlus/ParamountPlus.list)
+
+Raw: [https://raw.githubusercontent.com/zwz0607/rules/main/rule/Shadowrocket/ParamountPlus/ParamountPlus.list](https://raw.githubusercontent.com/zwz0607/rules/main/rule/Shadowrocket/ParamountPlus/ParamountPlus.list)
+
+#### Peacock
+
+CDN（推荐）: [https://cdn.jsdelivr.net/gh/zwz0607/rules@main/rule/Shadowrocket/Peacock/Peacock.list](https://cdn.jsdelivr.net/gh/zwz0607/rules@main/rule/Shadowrocket/Peacock/Peacock.list)
+
+Raw: [https://raw.githubusercontent.com/zwz0607/rules/main/rule/Shadowrocket/Peacock/Peacock.list](https://raw.githubusercontent.com/zwz0607/rules/main/rule/Shadowrocket/Peacock/Peacock.list)
+
+#### DAZN
+
+CDN（推荐）: [https://cdn.jsdelivr.net/gh/zwz0607/rules@main/rule/Shadowrocket/DAZN/DAZN.list](https://cdn.jsdelivr.net/gh/zwz0607/rules@main/rule/Shadowrocket/DAZN/DAZN.list)
+
+Raw: [https://raw.githubusercontent.com/zwz0607/rules/main/rule/Shadowrocket/DAZN/DAZN.list](https://raw.githubusercontent.com/zwz0607/rules/main/rule/Shadowrocket/DAZN/DAZN.list)
+
+#### Twitch
+
+CDN（推荐）: [https://cdn.jsdelivr.net/gh/zwz0607/rules@main/rule/Shadowrocket/Twitch/Twitch.list](https://cdn.jsdelivr.net/gh/zwz0607/rules@main/rule/Shadowrocket/Twitch/Twitch.list)
+
+Raw: [https://raw.githubusercontent.com/zwz0607/rules/main/rule/Shadowrocket/Twitch/Twitch.list](https://raw.githubusercontent.com/zwz0607/rules/main/rule/Shadowrocket/Twitch/Twitch.list)

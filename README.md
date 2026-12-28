@@ -20,10 +20,19 @@ Personal rules, maintained by Muse for Wen Ze. Synced daily from upstream, so th
 | GitHub | `rule/Surge/GitHub/GitHub.list` | `rule/Clash/GitHub/GitHub.list` | `rule/Loon/GitHub/GitHub.list` | `rule/Shadowrocket/GitHub/GitHub.list` |
 | Spotify | `rule/Surge/Spotify/Spotify.list` | `rule/Clash/Spotify/Spotify.list` | `rule/Loon/Spotify/Spotify.list` | `rule/Shadowrocket/Spotify/Spotify.list` |
 | AppStore | `rule/Surge/AppStore/AppStore.list` | `rule/Clash/AppStore/AppStore.list` | `rule/Loon/AppStore/AppStore.list` | `rule/Shadowrocket/AppStore/AppStore.list` |
+| Disney | `rule/Surge/Disney/Disney.list` | `rule/Clash/Disney/Disney.list` | `rule/Loon/Disney/Disney.list` | `rule/Shadowrocket/Disney/Disney.list` |
+| HBO | `rule/Surge/HBO/HBO.list` | `rule/Clash/HBO/HBO.list` | `rule/Loon/HBO/HBO.list` | `rule/Shadowrocket/HBO/HBO.list` |
+| PrimeVideo | `rule/Surge/PrimeVideo/PrimeVideo.list` | `rule/Clash/PrimeVideo/PrimeVideo.list` | `rule/Loon/PrimeVideo/PrimeVideo.list` | `rule/Shadowrocket/PrimeVideo/PrimeVideo.list` |
+| Hulu | `rule/Surge/Hulu/Hulu.list` | `rule/Clash/Hulu/Hulu.list` | `rule/Loon/Hulu/Hulu.list` | `rule/Shadowrocket/Hulu/Hulu.list` |
+| AppleTV | `rule/Surge/AppleTV/AppleTV.list` | `rule/Clash/AppleTV/AppleTV.list` | `rule/Loon/AppleTV/AppleTV.list` | `rule/Shadowrocket/AppleTV/AppleTV.list` |
+| ParamountPlus | `rule/Surge/ParamountPlus/ParamountPlus.list` | `rule/Clash/ParamountPlus/ParamountPlus.list` | `rule/Loon/ParamountPlus/ParamountPlus.list` | `rule/Shadowrocket/ParamountPlus/ParamountPlus.list` |
+| Peacock | `rule/Surge/Peacock/Peacock.list` | `rule/Clash/Peacock/Peacock.list` | `rule/Loon/Peacock/Peacock.list` | `rule/Shadowrocket/Peacock/Peacock.list` |
+| DAZN | `rule/Surge/DAZN/DAZN.list` | `rule/Clash/DAZN/DAZN.list` | `rule/Loon/DAZN/DAZN.list` | `rule/Shadowrocket/DAZN/DAZN.list` |
+| Twitch | `rule/Surge/Twitch/Twitch.list` | `rule/Clash/Twitch/Twitch.list` | `rule/Loon/Twitch/Twitch.list` | `rule/Shadowrocket/Twitch/Twitch.list` |
 
 ## Sources
 
-- Telegram, WhatsApp, Instagram, TikTok, YouTube, Netflix, Google, Facebook, Twitter, GitHub, Spotify: [blackmatrix7/ios_rule_script](https://github.com/blackmatrix7/ios_rule_script) (mirrored as-is).
+- Telegram, WhatsApp, Instagram, TikTok, YouTube, Netflix, Google, Facebook, Twitter, GitHub, Spotify, Disney, HBO, PrimeVideo, Hulu, AppleTV, ParamountPlus, Peacock, DAZN, Twitch: [blackmatrix7/ios_rule_script](https://github.com/blackmatrix7/ios_rule_script) (mirrored as-is).
 - AppStore: [blackmatrix7/ios_rule_script](https://github.com/blackmatrix7/ios_rule_script) (upstream, 2 domains) plus curated extras in `scripts/appstore-extra.list` (download/CDN domains: mzstatic.com, iosapps/osxapps.itunes.apple.com, cdn-apple.com, etc.).
 - AI: [Sukka's ai.conf](https://ruleset.skk.moe/List/non_ip/ai.conf) plus curated extras in `scripts/ai-extra.list`. Only AI services. No broad shared domains (no bing.com, googleapis.com, gstatic.com, auth0.com, stripe.com, sentry.io). Those would hijack unrelated traffic.
 - Bybit: [v2fly/domain-list-community](https://github.com/v2fly/domain-list-community) (`data/bybit`), synced daily, plus curated extras in `scripts/bybit-extra.list` (RuleGo). blackmatrix7 has no Bybit list.

@@ -85,3 +85,57 @@ Raw: [https://raw.githubusercontent.com/zwz0607/rules/main/rule/Surge/GitHub/Git
 CDN（推荐）: [https://cdn.jsdelivr.net/gh/zwz0607/rules@main/rule/Surge/Spotify/Spotify.list](https://cdn.jsdelivr.net/gh/zwz0607/rules@main/rule/Surge/Spotify/Spotify.list)
 
 Raw: [https://raw.githubusercontent.com/zwz0607/rules/main/rule/Surge/Spotify/Spotify.list](https://raw.githubusercontent.com/zwz0607/rules/main/rule/Surge/Spotify/Spotify.list)
+
+#### Disney
+
+CDN（推荐）: [https://cdn.jsdelivr.net/gh/zwz0607/rules@main/rule/Surge/Disney/Disney.list](https://cdn.jsdelivr.net/gh/zwz0607/rules@main/rule/Surge/Disney/Disney.list)
+
+Raw: [https://raw.githubusercontent.com/zwz0607/rules/main/rule/Surge/Disney/Disney.list](https://raw.githubusercontent.com/zwz0607/rules/main/rule/Surge/Disney/Disney.list)
+
+#### HBO
+
+CDN（推荐）: [https://cdn.jsdelivr.net/gh/zwz0607/rules@main/rule/Surge/HBO/HBO.list](https://cdn.jsdelivr.net/gh/zwz0607/rules@main/rule/Surge/HBO/HBO.list)
+
+Raw: [https://raw.githubusercontent.com/zwz0607/rules/main/rule/Surge/HBO/HBO.list](https://raw.githubusercontent.com/zwz0607/rules/main/rule/Surge/HBO/HBO.list)
+
+#### PrimeVideo
+
+CDN（推荐）: [https://cdn.jsdelivr.net/gh/zwz0607/rules@main/rule/Surge/PrimeVideo/PrimeVideo.list](https://cdn.jsdelivr.net/gh/zwz0607/rules@main/rule/Surge/PrimeVideo/PrimeVideo.list)
+
+Raw: [https://raw.githubusercontent.com/zwz0607/rules/main/rule/Surge/PrimeVideo/PrimeVideo.list](https://raw.githubusercontent.com/zwz0607/rules/main/rule/Surge/PrimeVideo/PrimeVideo.list)
+
+#### Hulu
+
+CDN（推荐）: [https://cdn.jsdelivr.net/gh/zwz0607/rules@main/rule/Surge/Hulu/Hulu.list](https://cdn.jsdelivr.net/gh/zwz0607/rules@main/rule/Surge/Hulu/Hulu.list)
+
+Raw: [https://raw.githubusercontent.com/zwz0607/rules/main/rule/Surge/Hulu/Hulu.list](https://raw.githubusercontent.com/zwz0607/rules/main/rule/Surge/Hulu/Hulu.list)
+
+#### AppleTV
+
+CDN（推荐）: [https://cdn.jsdelivr.net/gh/zwz0607/rules@main/rule/Surge/AppleTV/AppleTV.list](https://cdn.jsdelivr.net/gh/zwz0607/rules@main/rule/Surge/AppleTV/AppleTV.list)
+
+Raw: [https://raw.githubusercontent.com/zwz0607/rules/main/rule/Surge/AppleTV/AppleTV.list](https://raw.githubusercontent.com/zwz0607/rules/main/rule/Surge/AppleTV/AppleTV.list)
+
+#### ParamountPlus
+
+CDN（推荐）: [https://cdn.jsdelivr.net/gh/zwz0607/rules@main/rule/Surge/ParamountPlus/ParamountPlus.list](https://cdn.jsdelivr.net/gh/zwz0607/rules@main/rule/Surge/ParamountPlus/ParamountPlus.list)
+
+Raw: [https://raw.githubusercontent.com/zwz0607/rules/main/rule/Surge/ParamountPlus/ParamountPlus.list](https://raw.githubusercontent.com/zwz0607/rules/main/rule/Surge/ParamountPlus/ParamountPlus.list)
+
+#### Peacock
+
+CDN（推荐）: [https://cdn.jsdelivr.net/gh/zwz0607/rules@main/rule/Surge/Peacock/Peacock.list](https://cdn.jsdelivr.net/gh/zwz0607/rules@main/rule/Surge/Peacock/Peacock.list)
+
+Raw: [https://raw.githubusercontent.com/zwz0607/rules/main/rule/Surge/Peacock/Peacock.list](https://raw.githubusercontent.com/zwz0607/rules/main/rule/Surge/Peacock/Peacock.list)
+
+#### DAZN
+
+CDN（推荐）: [https://cdn.jsdelivr.net/gh/zwz0607/rules@main/rule/Surge/DAZN/DAZN.list](https://cdn.jsdelivr.net/gh/zwz0607/rules@main/rule/Surge/DAZN/DAZN.list)
+
+Raw: [https://raw.githubusercontent.com/zwz0607/rules/main/rule/Surge/DAZN/DAZN.list](https://raw.githubusercontent.com/zwz0607/rules/main/rule/Surge/DAZN/DAZN.list)
+
+#### Twitch
+
+CDN（推荐）: [https://cdn.jsdelivr.net/gh/zwz0607/rules@main/rule/Surge/Twitch/Twitch.list](https://cdn.jsdelivr.net/gh/zwz0607/rules@main/rule/Surge/Twitch/Twitch.list)
+
+Raw: [https://raw.githubusercontent.com/zwz0607/rules/main/rule/Surge/Twitch/Twitch.list](https://raw.githubusercontent.com/zwz0607/rules/main/rule/Surge/Twitch/Twitch.list)

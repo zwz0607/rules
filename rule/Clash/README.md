@@ -85,3 +85,57 @@ Raw: [https://raw.githubusercontent.com/zwz0607/rules/main/rule/Clash/GitHub/Git
 CDN（推荐）: [https://cdn.jsdelivr.net/gh/zwz0607/rules@main/rule/Clash/Spotify/Spotify.list](https://cdn.jsdelivr.net/gh/zwz0607/rules@main/rule/Clash/Spotify/Spotify.list)
 
 Raw: [https://raw.githubusercontent.com/zwz0607/rules/main/rule/Clash/Spotify/Spotify.list](https://raw.githubusercontent.com/zwz0607/rules/main/rule/Clash/Spotify/Spotify.list)
+
+#### Disney
+
+CDN（推荐）: [https://cdn.jsdelivr.net/gh/zwz0607/rules@main/rule/Clash/Disney/Disney.list](https://cdn.jsdelivr.net/gh/zwz0607/rules@main/rule/Clash/Disney/Disney.list)
+
+Raw: [https://raw.githubusercontent.com/zwz0607/rules/main/rule/Clash/Disney/Disney.list](https://raw.githubusercontent.com/zwz0607/rules/main/rule/Clash/Disney/Disney.list)
+
+#### HBO
+
+CDN（推荐）: [https://cdn.jsdelivr.net/gh/zwz0607/rules@main/rule/Clash/HBO/HBO.list](https://cdn.jsdelivr.net/gh/zwz0607/rules@main/rule/Clash/HBO/HBO.list)
+
+Raw: [https://raw.githubusercontent.com/zwz0607/rules/main/rule/Clash/HBO/HBO.list](https://raw.githubusercontent.com/zwz0607/rules/main/rule/Clash/HBO/HBO.list)
+
+#### PrimeVideo
+
+CDN（推荐）: [https://cdn.jsdelivr.net/gh/zwz0607/rules@main/rule/Clash/PrimeVideo/PrimeVideo.list](https://cdn.jsdelivr.net/gh/zwz0607/rules@main/rule/Clash/PrimeVideo/PrimeVideo.list)
+
+Raw: [https://raw.githubusercontent.com/zwz0607/rules/main/rule/Clash/PrimeVideo/PrimeVideo.list](https://raw.githubusercontent.com/zwz0607/rules/main/rule/Clash/PrimeVideo/PrimeVideo.list)
+
+#### Hulu
+
+CDN（推荐）: [https://cdn.jsdelivr.net/gh/zwz0607/rules@main/rule/Clash/Hulu/Hulu.list](https://cdn.jsdelivr.net/gh/zwz0607/rules@main/rule/Clash/Hulu/Hulu.list)
+
+Raw: [https://raw.githubusercontent.com/zwz0607/rules/main/rule/Clash/Hulu/Hulu.list](https://raw.githubusercontent.com/zwz0607/rules/main/rule/Clash/Hulu/Hulu.list)
+
+#### AppleTV
+
+CDN（推荐）: [https://cdn.jsdelivr.net/gh/zwz0607/rules@main/rule/Clash/AppleTV/AppleTV.list](https://cdn.jsdelivr.net/gh/zwz0607/rules@main/rule/Clash/AppleTV/AppleTV.list)
+
+Raw: [https://raw.githubusercontent.com/zwz0607/rules/main/rule/Clash/AppleTV/AppleTV.list](https://raw.githubusercontent.com/zwz0607/rules/main/rule/Clash/AppleTV/AppleTV.list)
+
+#### ParamountPlus
+
+CDN（推荐）: [https://cdn.jsdelivr.net/gh/zwz0607/rules@main/rule/Clash/ParamountPlus/ParamountPlus.list](https://cdn.jsdelivr.net/gh/zwz0607/rules@main/rule/Clash/ParamountPlus/ParamountPlus.list)
+
+Raw: [https://raw.githubusercontent.com/zwz0607/rules/main/rule/Clash/ParamountPlus/ParamountPlus.list](https://raw.githubusercontent.com/zwz0607/rules/main/rule/Clash/ParamountPlus/ParamountPlus.list)
+
+#### Peacock
+
+CDN（推荐）: [https://cdn.jsdelivr.net/gh/zwz0607/rules@main/rule/Clash/Peacock/Peacock.list](https://cdn.jsdelivr.net/gh/zwz0607/rules@main/rule/Clash/Peacock/Peacock.list)
+
+Raw: [https://raw.githubusercontent.com/zwz0607/rules/main/rule/Clash/Peacock/Peacock.list](https://raw.githubusercontent.com/zwz0607/rules/main/rule/Clash/Peacock/Peacock.list)
+
+#### DAZN
+
+CDN（推荐）: [https://cdn.jsdelivr.net/gh/zwz0607/rules@main/rule/Clash/DAZN/DAZN.list](https://cdn.jsdelivr.net/gh/zwz0607/rules@main/rule/Clash/DAZN/DAZN.list)
+
+Raw: [https://raw.githubusercontent.com/zwz0607/rules/main/rule/Clash/DAZN/DAZN.list](https://raw.githubusercontent.com/zwz0607/rules/main/rule/Clash/DAZN/DAZN.list)
+
+#### Twitch
+
+CDN（推荐）: [https://cdn.jsdelivr.net/gh/zwz0607/rules@main/rule/Clash/Twitch/Twitch.list](https://cdn.jsdelivr.net/gh/zwz0607/rules@main/rule/Clash/Twitch/Twitch.list)
+
+Raw: [https://raw.githubusercontent.com/zwz0607/rules/main/rule/Clash/Twitch/Twitch.list](https://raw.githubusercontent.com/zwz0607/rules/main/rule/Clash/Twitch/Twitch.list)
