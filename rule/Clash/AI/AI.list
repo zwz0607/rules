@@ -5,7 +5,6 @@
 # SOURCE: https://ruleset.skk.moe/List/non_ip/ai.conf (Sukka) + scripts/ai-extra.list
 # NOTE: Only AI services, no broad shared domains (no bing.com, googleapis.com, gstatic.com, auth0.com, stripe.com, sentry.io). Those would hijack unrelated traffic.
 # USAGE (Clash): rule-providers: {AI: {type: http, behavior: classical, format: text, url: https://cdn.jsdelivr.net/gh/zwz0607/rules@main/rule/Clash/AI/AI.list, path: ./rules/AI.list, interval: 86400}} then RULE-SET,AI,PROXY
-# NOTE: Converted for Clash (mihomo classical text): Sukka has no Clash-format AI source, so this is built from the same non_ip ai.conf as the other versions.
 # NOTE: URL-REGEX removed in this version, Gemini main domains are still covered.
 
 DOMAIN-SUFFIX,g.ai
@@ -78,17 +77,15 @@ DOMAIN-SUFFIX,claude.app
 DOMAIN-SUFFIX,claude.dev
 DOMAIN-SUFFIX,claude.new
 DOMAIN-SUFFIX,claudeusercontent.com
-DOMAIN,downloads.claude.ai
-DOMAIN,api.anthropic.com
-DOMAIN,console.anthropic.com
-DOMAIN-SUFFIX,platform.claude.com
-DOMAIN-SUFFIX,muse.ai
-DOMAIN-SUFFIX,metaaivm.com
 DOMAIN,copilot.microsoft.com
 DOMAIN-SUFFIX,modelcontextprotocol.com
 DOMAIN-SUFFIX,modelcontextprotocol.io
 DOMAIN-SUFFIX,modelcontextprotocol.net
 DOMAIN-SUFFIX,modelcontextprotocol.org
+
+# Meta Muse (added 2026-12-10; muse.ai for auth/API, metaaivm.com for the encrypted chat WebSocket).
+DOMAIN-SUFFIX,muse.ai
+DOMAIN-SUFFIX,metaaivm.com
 
 # Chinese AI services (added 2026-11-27; not covered by Sukka or funnysurge).
 # Narrow hosts/suffixes only. Never add aliyun.com, baidu.com, tencent.com (too broad).
