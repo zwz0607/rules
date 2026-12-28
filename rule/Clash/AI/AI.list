@@ -1,0 +1,127 @@
+# NAME: AI
+# AUTHOR: Muse for Wen Ze
+# REPO: https://github.com/zwz0607/rules
+# UPDATED: 2026-12-28
+# SOURCE: https://ruleset.skk.moe/List/non_ip/ai.conf (Sukka) + scripts/ai-extra.list
+# NOTE: Only AI services, no broad shared domains (no bing.com, googleapis.com, gstatic.com, auth0.com, stripe.com, sentry.io). Those would hijack unrelated traffic.
+# USAGE (Clash): rule-providers: {AI: {type: http, behavior: classical, format: text, url: https://cdn.jsdelivr.net/gh/zwz0607/rules@main/rule/Clash/AI/AI.list, path: ./rules/AI.list, interval: 86400}} then RULE-SET,AI,PROXY
+# NOTE: Converted for Clash (mihomo classical text): Sukka has no Clash-format AI source, so this is built from the same non_ip ai.conf as the other versions.
+# NOTE: URL-REGEX removed in this version, Gemini main domains are still covered.
+
+DOMAIN-SUFFIX,g.ai
+DOMAIN-SUFFIX,x.ai
+DOMAIN-SUFFIX,ai.com
+DOMAIN-SUFFIX,clau.de
+DOMAIN-SUFFIX,dify.ai
+DOMAIN-SUFFIX,meta.ai
+DOMAIN-SUFFIX,poe.com
+DOMAIN-SUFFIX,chat.com
+DOMAIN-SUFFIX,grok.com
+DOMAIN-SUFFIX,groq.com
+DOMAIN-SUFFIX,sora.com
+DOMAIN-SUFFIX,claude.ai
+DOMAIN-SUFFIX,cursor.sh
+DOMAIN-SUFFIX,jasper.ai
+DOMAIN-SUFFIX,claude.com
+DOMAIN-SUFFIX,openart.ai
+DOMAIN-SUFFIX,chatgpt.com
+DOMAIN,claude.site
+DOMAIN-SUFFIX,clipdrop.co
+DOMAIN-SUFFIX,opencode.ai
+DOMAIN-SUFFIX,chatgpt.site
+DOMAIN-SUFFIX,deepmind.com
+DOMAIN,ai.google.dev
+DOMAIN-SUFFIX,anthropic.com
+DOMAIN,cloud.zed.dev
+DOMAIN-SUFFIX,gemini.google
+DOMAIN-SUFFIX,oaistatic.com
+DOMAIN,openrouter.ai
+DOMAIN-SUFFIX,perplexity.ai
+DOMAIN,api.github.com
+DOMAIN-SUFFIX,bard.google.com
+DOMAIN-SUFFIX,deepmind.google
+DOMAIN,api.jetbrains.ai
+DOMAIN,jules.google.com
+DOMAIN-SUFFIX,gemini.google.com
+DOMAIN-SUFFIX,notebooklm.google
+DOMAIN,antigravity.google
+DOMAIN,server.codeium.com
+DOMAIN,aida.googleapis.com
+DOMAIN-SUFFIX,aistudio.google.com
+DOMAIN-SUFFIX,generativeai.google
+DOMAIN,aicode.googleapis.com
+DOMAIN-SUFFIX,makersuite.google.com
+DOMAIN-SUFFIX,notebooklm.google.com
+DOMAIN,antigravity-unleash.goog
+DOMAIN-SUFFIX,geller-pa.googleapis.com
+DOMAIN,gateway.ai.cloudflare.com
+DOMAIN,aisandbox-pa.googleapis.com
+DOMAIN-SUFFIX,cloudcode-pa.googleapis.com
+DOMAIN,bridge.claudeusercontent.com
+DOMAIN,server.self-serve.windsurf.com
+DOMAIN,robinfrontend-pa.googleapis.com
+DOMAIN,geminiweb-pa.clients6.google.com
+DOMAIN,alkalicore-pa.clients6.google.com
+DOMAIN,daily-cloudcode-pa.googleapis.com
+DOMAIN-SUFFIX,generativelanguage.googleapis.com
+DOMAIN-SUFFIX,proactivebackend-pa.googleapis.com
+DOMAIN,daily-cloudcode-pa.sandbox.googleapis.com
+DOMAIN-KEYWORD,alkalimakersuite-pa.clients6.google.com
+DOMAIN-KEYWORD,openai
+
+# Curated extras (not in Sukka)
+# Curated AI extras (not in Sukka's ai.conf).
+# The daily sync appends these to Sukka's list when building rule/*/AI.list.
+# Only AI services. No broad shared domains.
+DOMAIN,cdn.usefathom.com
+DOMAIN-SUFFIX,claude.app
+DOMAIN-SUFFIX,claude.dev
+DOMAIN-SUFFIX,claude.new
+DOMAIN-SUFFIX,claudeusercontent.com
+DOMAIN,downloads.claude.ai
+DOMAIN,api.anthropic.com
+DOMAIN,console.anthropic.com
+DOMAIN-SUFFIX,platform.claude.com
+DOMAIN-SUFFIX,muse.ai
+DOMAIN-SUFFIX,metaaivm.com
+DOMAIN,copilot.microsoft.com
+DOMAIN-SUFFIX,modelcontextprotocol.com
+DOMAIN-SUFFIX,modelcontextprotocol.io
+DOMAIN-SUFFIX,modelcontextprotocol.net
+DOMAIN-SUFFIX,modelcontextprotocol.org
+
+# Chinese AI services (added 2026-11-27; not covered by Sukka or funnysurge).
+# Narrow hosts/suffixes only. Never add aliyun.com, baidu.com, tencent.com (too broad).
+DOMAIN-SUFFIX,deepseek.com
+DOMAIN-SUFFIX,kimi.com
+DOMAIN,kimi.moonshot.cn
+DOMAIN-SUFFIX,qwen.ai
+DOMAIN,tongyi.aliyun.com
+DOMAIN,dashscope.aliyuncs.com
+DOMAIN-SUFFIX,doubao.com
+DOMAIN,doubao.volces.com
+DOMAIN-SUFFIX,chatglm.cn
+DOMAIN-SUFFIX,bigmodel.cn
+DOMAIN,yiyan.baidu.com
+DOMAIN,yuanbao.tencent.com
+DOMAIN,xinghuo.xfyun.cn
+DOMAIN-SUFFIX,hailuoai.com
+
+# Other mainstream AI (added 2026-11-27).
+DOMAIN-SUFFIX,mistral.ai
+DOMAIN-SUFFIX,character.ai
+DOMAIN-SUFFIX,midjourney.com
+DOMAIN-SUFFIX,huggingface.co
+DOMAIN-SUFFIX,stability.ai
+DOMAIN-SUFFIX,suno.com
+DOMAIN-SUFFIX,v0.dev
+DOMAIN-SUFFIX,bolt.new
+DOMAIN-SUFFIX,together.ai
+DOMAIN,api.together.xyz
+DOMAIN-SUFFIX,cohere.com
+DOMAIN-SUFFIX,you.com
+DOMAIN-SUFFIX,pi.ai
+DOMAIN-SUFFIX,leonardo.ai
+DOMAIN-SUFFIX,runwayml.com
+DOMAIN-SUFFIX,fireworks.ai
+DOMAIN-SUFFIX,bedrock.amazonaws.com
