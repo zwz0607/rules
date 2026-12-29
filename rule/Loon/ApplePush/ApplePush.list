@@ -1,0 +1,10 @@
+# NAME: ApplePush
+# AUTHOR: Muse for Wen Ze
+# REPO: https://github.com/zwz0607/rules
+# UPDATED: 2026-12-29
+# SOURCE: Custom (no upstream). Apple APNs push endpoints.
+# NOTE: push.apple.com.cn is also matched by AppStore's apple.com.cn suffix (DIRECT). Any config using this list must place ApplePush BEFORE AppStore and before GEOIP,CN so push traffic is proxied instead of going direct.
+# USAGE (Loon): Remote Rule, https://cdn.jsdelivr.net/gh/zwz0607/rules@main/rule/Loon/ApplePush/ApplePush.list
+
+DOMAIN-SUFFIX,push.apple.com
+DOMAIN-SUFFIX,push.apple.com.cn
